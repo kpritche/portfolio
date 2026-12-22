@@ -40,6 +40,10 @@ jobs:
         env:
           BASE_URL: /${{ github.event.repository.name }}
 
+      - name: Redirect old page addresses
+        run: |
+          python scripts/redirects.py portfolio/_build/html "/${{ github.event.repository.name }}"
+
       - name: Deploy to gh-pages branch
         if: github.event_name == 'push' && github.ref == 'refs/heads/main'
         uses: peaceiris/actions-gh-pages@v3
