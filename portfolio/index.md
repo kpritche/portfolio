@@ -40,7 +40,7 @@ Away from Purdue, I do similar systems and tooling work in other settings.
 
 ::::{grid} 1 1 2 2
 :::{card} Church IT and Service Automation
-Weekly printed bulletins and slides took 4 to 5 hours at the church where I run all IT. I worked out ProPresenter's undocumented file format and wrote a tool that pulls Planning Center plans to make both in under 15 minutes. I also wrote a four-station operations manual for AV volunteers.
+Weekly printed bulletins and slides took 4 to 5 hours at the church where I run all IT. I wrote a tool that pulls the plan from Planning Center and makes both the bulletins and native ProPresenter slides in under 15 minutes. It builds on greyshirtguy's open-source work on the ProPresenter file format. I also wrote a four-station operations manual for AV volunteers.
 :::
 :::{card} Home Servers and Network Watchdog
 After a 12-hour internet outage, I built a watchdog that detects a lost connection and restarts my modem. I run several servers at home, with battery backup configured to shut them down in order. One is a photo server for my family that feeds picture frames I made from cheap tablets.
