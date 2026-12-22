@@ -17,6 +17,18 @@ project:
       title: Home
     - file: curricular/engr-131.md
       title: ENGR 131 Course
+    - file: curricular/autograding.md
+      title: Autograding
+    - file: curricular/fye-lms.md
+      title: FYE LMS
+    - file: curricular/course-design.md
+      title: Course Design
+    - file: beyond/church-technology.md
+      title: Church Technology
+    - file: beyond/home-infrastructure.md
+      title: Infrastructure
+    - file: beyond/live-production.md
+      title: Live Production
 
 site:
   template: book-theme
@@ -34,7 +46,7 @@ site:
   
   nav:
     - title: Home
-      url: /index
+      url: /
     - title: GitHub
       url: https://github.com/kpritche
     - title: LinkedIn
