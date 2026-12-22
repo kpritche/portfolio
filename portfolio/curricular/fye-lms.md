@@ -10,7 +10,7 @@ FYE LMS is a prototype web platform I am building for first-year engineering cou
 In the live ENGR 131 course today, students use three separate places to complete their coursework. They read the course on one site, turn in their files on Gradescope, and check their grades in Brightspace. Here, those three steps happen in one view. A student reads a course page, submits Python or Excel work directly on that same page, and sees the grading feedback appear right there.
 
 :::{figure} ../docs/fye-lms-course-map.png
-:alt: ENGR 131 map with Professional Development, Excel, AI, and Python progress bars, plus Linear Regression open to Pre-Class, In-Class, and Assignments submission marks.
+:alt: ENGR 131 map with Professional Development, Excel, and AI progress bars, plus Linear Regression open to Pre-Class, In-Class, and Assignments submission marks.
 :width: 100%
 
 The ENGR 131 course map tracks progress by part and marks submitted Pre-Class, In-Class, and Assignments work in Linear Regression.
