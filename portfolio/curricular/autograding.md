@@ -7,7 +7,7 @@ I help maintain Purdue First-Year Engineering's shared autograding system, addin
 
 ## What the grading system covers
 
-Purdue First-Year Engineering grades assignments through Gradescope on a shared grading system. I extended that system and help maintain it, and it serves about 2,600 students each semester. Right now, the setup covers 27 assignments in ENGR 131. Sixteen MATLAB assignments for ENGR 132 are also built and will start in Spring 2027, though no students have used those yet.
+Purdue First-Year Engineering grades assignments through Gradescope on a shared grading system. I extended that system and help maintain it, and it serves about 2,600 students each semester. Right now, the setup covers 27 assignments in ENGR 131. A colleague on the curriculum team and I built those assignment graders. Sixteen MATLAB assignments for ENGR 132 are also built and will start in Spring 2027, though no students have used those yet.
 
 :::{figure}
 ```{mermaid}
