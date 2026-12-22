@@ -46,7 +46,7 @@ site:
   
   nav:
     - title: Home
-      url: /
+      url: /index
     - title: GitHub
       url: https://github.com/kpritche
     - title: LinkedIn
