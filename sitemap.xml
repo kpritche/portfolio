@@ -5,33 +5,24 @@
     <loc>http://localhost:3000</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/overview</loc>
+    <loc>http://localhost:3000/engr-131</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/fye-materials</loc>
+    <loc>http://localhost:3000/autograding</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/overview-1</loc>
+    <loc>http://localhost:3000/fye-lms</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/python-tools</loc>
+    <loc>http://localhost:3000/course-design</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/church-automation</loc>
+    <loc>http://localhost:3000/church-technology</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/self-hosting</loc>
+    <loc>http://localhost:3000/home-infrastructure</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/overview-2</loc>
-  </url>
-  <url>
-    <loc>http://localhost:3000/live-audio-systems</loc>
-  </url>
-  <url>
-    <loc>http://localhost:3000/network-infrastructure</loc>
-  </url>
-  <url>
-    <loc>http://localhost:3000/automation-control</loc>
+    <loc>http://localhost:3000/live-production</loc>
   </url>
 </urlset>

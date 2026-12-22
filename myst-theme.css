@@ -1,1 +1,9 @@
-/* No Custom Stylesheet Provided */
+/* User Provided Stylesheet */
+
+/* The theme's hidden heading anchors sit 10px past the text and make phones scroll sideways. */
+html, body { overflow-x: clip; }
+
+/* Keep the portrait small on phones so the introduction starts on the first screen. */
+@media (max-width: 640px) {
+  img[alt="Kory Pritchett"] { width: 110px !important; }
+}
