@@ -22,7 +22,7 @@ The projects below cover my Purdue courses, the grading and LMS systems, and my 
 
 ### Rebuilding ENGR 131 as One Version-Controlled Course
 
-The course runs on GitHub, Codespaces, and Jupyter Book, and GitHub Actions builds and publishes the site whenever content is pushed. Its five parts are professional development, Excel, AI, Python, and a team design project.
+The course runs on GitHub, Codespaces, and Jupyter Book, and GitHub Actions builds and tests the site for every proposed change. Its five parts are professional development, Excel, AI, Python, and a team design project.
 
 [ENGR 131 Course](curricular/engr-131.md) · [Live ENGR 131 course site](https://purdue-fye.github.io/engr-13100-2026-fall/intro.html)
 

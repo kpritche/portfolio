@@ -21,7 +21,7 @@ Course pages are written in MyST Markdown, and 27 assignments are graded automat
 
 ## How changes reach students
 
-Writing and converting content for the course is manual. An author writes or edits the MyST Markdown pages by hand and pushes the changes to GitHub. Once content is pushed, GitHub Actions builds and publishes the Jupyter Book course site automatically.
+Writing and converting content for the course is manual. An author writes or edits the MyST Markdown pages by hand and pushes the changes to GitHub. For every proposed change, GitHub Actions builds and tests the Jupyter Book course site automatically. Any change that breaks the build cannot be merged. Publishing to students is a separate step, run deliberately with a single command.
 
 The Gradescope autograders for the course's automatically graded assignments pull their tests from that same repository. When someone corrects a test, the fix goes live as soon as it is merged.
 
@@ -29,11 +29,11 @@ The Gradescope autograders for the course's automatically graded assignments pul
 ```{mermaid}
 flowchart TB
   A["Author edits MyST page"] --> B["Change reviewed and pushed"]
-  B --> C["GitHub Actions builds site"] --> D["Course site updates"]
+  B --> C["GitHub Actions build and test"] --> D["Manual publish with one command"]
   B --> E["Autograder uses new tests"]
 ```
 
-Course pages and Gradescope autograder tests share one GitHub repository, so pushed and merged updates build the live site and update grading tests automatically.
+Course pages and Gradescope autograder tests share one GitHub repository, where proposed updates build and test the site while merged grading tests go live immediately.
 :::
 
 ## Keeping authors on one style guide
