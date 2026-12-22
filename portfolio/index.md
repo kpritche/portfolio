@@ -22,7 +22,7 @@ The projects below cover my Purdue courses, the grading and LMS systems, and my 
 
 ### Rebuilding ENGR 131 as One Version-Controlled Course
 
-More than 20 ENGR 131 sections previously kept separate materials, meaning every fix had to be repeated across sections. I proposed one version-controlled course on GitHub, Codespaces, and Jupyter Book, and led the technical build. Whenever content is pushed, GitHub Actions builds and publishes the site. The curriculum team and I wrote the five parts: professional development, Excel, AI, Python, and a team design project. The new course shipped for Fall 2026.
+The course runs on GitHub, Codespaces, and Jupyter Book, and GitHub Actions builds and publishes the site whenever content is pushed. Its five parts are professional development, Excel, AI, Python, and a team design project.
 
 [ENGR 131 Course](curricular/engr-131.md)
 
