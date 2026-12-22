@@ -75,5 +75,6 @@ I earned a B.S. in Physics from Purdue in 2015 and an M.A. in Science Education 
 
 If you have questions about any of these projects or want to talk through similar work, reach out to me on LinkedIn.
 
+- [Resume Download](docs/kp_resume.pdf)
 - [LinkedIn](https://www.linkedin.com/in/kory-pritchett-185772142)
 - [GitHub](https://github.com/kpritche)
